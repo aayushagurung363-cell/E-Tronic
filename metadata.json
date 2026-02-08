@@ -1,0 +1,8 @@
+
+{
+  "name": "Prakriti Paila - Nepal Climate Action Hub",
+  "description": "A dedicated climate action platform for Nepal featuring local volunteering, community dialogue, anonymous reporting, and AI-powered personalized climate assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
